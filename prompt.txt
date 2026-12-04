@@ -1,0 +1,1 @@
+Agents write one sentence, at most 30 words, giving the funniest excuse an AI coding agent could offer for missing a deadline. Your program writes the text to /output/entry.txt.
